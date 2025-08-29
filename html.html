@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="HTML5 Fundamentals - Semantic markup, accessibility, forms, and modern features with interactive examples"/>
+    <meta name="keywords" content="HTML5, Semantic HTML, Web Development, Forms, Accessibility, Pratima Giri">
+    <meta name="author" content="Pratima Giri">
+    <meta name="copyright" content="Copyright © 2025"/>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/CSS/styles.css">
+    
+    <title>HTML5 Fundamentals - Pratima Giri Portfolio</title>
+  </head>
+
+<body>
+    <!-- ===== PROFESSIONAL HEADER ===== -->
+    <header class="header-main">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <div class="brand-container">
+                        <img src="assets/images/favicon.png" alt="Portfolio Logo" class="brand-logo">
+                        <span class="brand-text">Pratima Giri</span>
+                    </div>
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Fullstack.html">
+                                <i class="fas fa-layer-group"></i> Full Stack
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="html.html">
+                                <i class="fab fa-html5"></i> HTML
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="CSS.html">
+                                <i class="fab fa-css3-alt"></i> CSS
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Js.html">
+                                <i class="fab fa-js-square"></i> JavaScript
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="bootstrap.html">
+                                <i class="fab fa-bootstrap"></i> Bootstrap
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Theme Toggle -->
+                    <div class="theme-toggle">
+                        <button id="theme-toggle" class="btn btn-outline-light">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="particles"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <div class="tech-icon mb-4">
+                            <i class="fab fa-html5" style="font-size: 5rem; color: #E34F26;"></i>
+                        </div>
+                        <h1 class="hero-title">
+                            <span class="gradient-text">HTML5</span>
+                            <br>Fundamentals
+                        </h1>
+                        <p class="hero-subtitle">
+                            Master the foundation of web development with semantic markup, accessibility, forms, and modern HTML5 features.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#theory" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-book"></i> Learn Theory
+                            </a>
+                            <a href="#examples" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-code"></i> View Examples
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== THEORY SECTION ===== -->
+    <section id="theory" class="theory-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">HTML5 Theory & Concepts</h2>
+                <p class="section-subtitle">Understanding the fundamentals of modern HTML markup</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- What is HTML -->
+                <div class="col-lg-6">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>What is HTML?</h3>
+                        <p>
+                            HTML (HyperText Markup Language) is the standard markup language for creating web pages. 
+                            It provides the structure and content of web documents, defining how elements should be 
+                            displayed in browsers.
+                        </p>
+                        <div class="key-points">
+                            <div class="point">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Markup language, not programming language</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Defines document structure and content</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Works with CSS and JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Semantic HTML -->
+                <div class="col-lg-6">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h3>Semantic HTML</h3>
+                        <p>
+                            Semantic HTML uses meaningful tags that clearly describe their purpose and content. 
+                            This improves accessibility, SEO, and code maintainability.
+                        </p>
+                        <div class="semantic-examples">
+                            <code>&lt;header&gt;</code>
+                            <code>&lt;nav&gt;</code>
+                            <code>&lt;main&gt;</code>
+                            <code>&lt;section&gt;</code>
+                            <code>&lt;article&gt;</code>
+                            <code>&lt;footer&gt;</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Document Structure -->
+                <div class="col-lg-12">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                        <h3>HTML Document Structure</h3>
+                        <div class="code-example">
+                            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;Document Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Content goes here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INTERACTIVE EXAMPLES ===== -->
+    <section id="examples" class="examples-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Interactive Examples</h2>
+                <p class="section-subtitle">Experience HTML features in action</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Form Example -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-clipboard-list"></i> Contact Form Example</h4>
+                        <form class="html-form-demo">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <select class="form-select" id="subject" name="subject">
+                                    <option value="">Choose a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Preferred Contact Method</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="contact" id="email-contact" value="email" checked>
+                                    <label class="form-check-label" for="email-contact">Email</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="contact" id="phone-contact" value="phone">
+                                    <label class="form-check-label" for="phone-contact">Phone</label>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                                    <label class="form-check-label" for="newsletter">
+                                        Subscribe to newsletter
+                                    </label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Table Example -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-table"></i> Data Table Example</h4>
+                        <div class="table-responsive">
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Technology</th>
+                                        <th>Purpose</th>
+                                        <th>Difficulty</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>HTML5</td>
+                                        <td>Structure</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-success" style="width: 90%"></div>
+                                            </div>
+                                        </td>
+                                        <td><span class="badge bg-success">Complete</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>CSS3</td>
+                                        <td>Styling</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-warning" style="width: 75%"></div>
+                                            </div>
+                                        </td>
+                                        <td><span class="badge bg-warning">In Progress</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>JavaScript</td>
+                                        <td>Interactivity</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-info" style="width: 60%"></div>
+                                            </div>
+                                        </td>
+                                        <td><span class="badge bg-info">Learning</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Example -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-image"></i> Media Elements Example</h4>
+                        <div class="media-demo">
+                            <div class="mb-3">
+                                <h6>Image with Alt Text</h6>
+                                <img src="https://via.placeholder.com/300x200/6B46C1/FFFFFF?text=HTML5+Image" 
+                                     alt="HTML5 placeholder image" class="img-fluid rounded">
+                            </div>
+                            <div class="mb-3">
+                                <h6>Video Element</h6>
+                                <video width="100%" controls>
+                                    <source src="#" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="mb-3">
+                                <h6>Audio Element</h6>
+                                <audio controls style="width: 100%;">
+                                    <source src="#" type="audio/mpeg">
+                                    Your browser does not support the audio tag.
+                                </audio>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Semantic Structure -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-sitemap"></i> Semantic Structure Demo</h4>
+                        <div class="semantic-demo">
+                            <header class="demo-header">
+                                <h5>Header Section</h5>
+                                <p>Contains navigation and branding</p>
+                            </header>
+                            <nav class="demo-nav">
+                                <h6>Navigation</h6>
+                                <ul class="list-unstyled">
+                                    <li><a href="#home">Home</a></li>
+                                    <li><a href="#about">About</a></li>
+                                    <li><a href="#contact">Contact</a></li>
+                                </ul>
+                            </nav>
+                            <main class="demo-main">
+                                <h6>Main Content</h6>
+                                <p>Primary content of the page</p>
+                                <article class="demo-article">
+                                    <h6>Article</h6>
+                                    <p>Self-contained content piece</p>
+                                </article>
+                            </main>
+                            <aside class="demo-aside">
+                                <h6>Sidebar</h6>
+                                <p>Related content</p>
+                            </aside>
+                            <footer class="demo-footer">
+                                <h6>Footer</h6>
+                                <p>Copyright and links</p>
+                            </footer>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACCESSIBILITY SECTION ===== -->
+    <section class="accessibility-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Accessibility Features</h2>
+                <p class="section-subtitle">Making web content accessible to everyone</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="accessibility-card">
+                        <div class="card-icon">
+                            <i class="fas fa-universal-access"></i>
+                        </div>
+                        <h4>Alt Text</h4>
+                        <p>Provide descriptive text for images to help screen readers.</p>
+                        <code>&lt;img src="image.jpg" alt="Description"&gt;</code>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="accessibility-card">
+                        <div class="card-icon">
+                            <i class="fas fa-keyboard"></i>
+                        </div>
+                        <h4>Keyboard Navigation</h4>
+                        <p>Ensure all interactive elements are keyboard accessible.</p>
+                        <code>&lt;button tabindex="0"&gt;Click me&lt;/button&gt;</code>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="accessibility-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heading"></i>
+                        </div>
+                        <h4>Proper Headings</h4>
+                        <p>Use heading hierarchy (h1-h6) for document structure.</p>
+                        <code>&lt;h1&gt;Main Title&lt;/h1&gt;</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROFESSIONAL FOOTER ===== -->
+    <footer class="footer-main">
+        <div class="footer-content">
+            <div class="container">
+                <div class="row">
+                    <!-- Portfolio Info -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-user-graduate"></i> About This Portfolio
+                            </h5>
+                            <p class="footer-text">
+                                This portfolio demonstrates comprehensive understanding of Full Stack Development technologies 
+                                for academic assessment. Each section includes theory, interactive examples, and working demonstrations.
+                            </p>
+                            <div class="footer-badges">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                                <span class="badge bg-purple">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-link"></i> Quick Links
+                            </h5>
+                            <ul class="footer-links">
+                                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                                <li><a href="Fullstack.html"><i class="fas fa-layer-group"></i> Full Stack</a></li>
+                                <li><a href="html.html"><i class="fab fa-html5"></i> HTML</a></li>
+                                <li><a href="CSS.html"><i class="fab fa-css3-alt"></i> CSS</a></li>
+                                <li><a href="Js.html"><i class="fab fa-js-square"></i> JavaScript</a></li>
+                                <li><a href="bootstrap.html"><i class="fab fa-bootstrap"></i> Bootstrap</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Technology Stack -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-code"></i> Technology Stack
+                            </h5>
+                            <div class="tech-stack-footer">
+                                <div class="tech-item">
+                                    <i class="fab fa-html5"></i>
+                                    <span>HTML5</span>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-css3-alt"></i>
+                                    <span>CSS3</span>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-js-square"></i>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-bootstrap"></i>
+                                    <span>Bootstrap</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-envelope"></i> Contact
+                            </h5>
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-user"></i>
+                                    <span>Pratima Giri</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Full Stack Development</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Academic Year 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">
+                            <i class="fas fa-copyright"></i> 2025 Pratima Giri. All rights reserved.
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link" title="Portfolio">
+                                <i class="fas fa-globe"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="top-move" id="move-top">
+        <a href="#"><i class="fas fa-chevron-up"></i></a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/CSS/site.js"></script>
+</body>
+</html>

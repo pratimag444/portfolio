@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="CSS3 Fundamentals - Styling, animations, responsive design, and modern CSS techniques with interactive examples"/>
+    <meta name="keywords" content="CSS3, Styling, Animations, Responsive Design, Web Development, Pratima Giri">
+    <meta name="author" content="Pratima Giri">
+    <meta name="copyright" content="Copyright © 2025"/>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/CSS/styles.css">
+    
+    <title>CSS3 Fundamentals - Pratima Giri Portfolio</title>
+  </head>
+
+<body>
+    <!-- ===== PROFESSIONAL HEADER ===== -->
+    <header class="header-main">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <div class="brand-container">
+                        <img src="assets/images/favicon.png" alt="Portfolio Logo" class="brand-logo">
+                        <span class="brand-text">Pratima Giri</span>
+                    </div>
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Fullstack.html">
+                                <i class="fas fa-layer-group"></i> Full Stack
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="html.html">
+                                <i class="fab fa-html5"></i> HTML
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="CSS.html">
+                                <i class="fab fa-css3-alt"></i> CSS
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Js.html">
+                                <i class="fab fa-js-square"></i> JavaScript
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="bootstrap.html">
+                                <i class="fab fa-bootstrap"></i> Bootstrap
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Theme Toggle -->
+                    <div class="theme-toggle">
+                        <button id="theme-toggle" class="btn btn-outline-light">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="particles"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <div class="tech-icon mb-4">
+                            <i class="fab fa-css3-alt" style="font-size: 5rem; color: #1572B6;"></i>
+                        </div>
+                        <h1 class="hero-title">
+                            <span class="gradient-text">CSS3</span>
+                            <br>Styling & Design
+                        </h1>
+                        <p class="hero-subtitle">
+                            Master modern CSS techniques including animations, responsive design, Flexbox, Grid, and advanced styling.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#theory" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-book"></i> Learn Theory
+                            </a>
+                            <a href="#examples" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-palette"></i> View Examples
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== THEORY SECTION ===== -->
+    <section id="theory" class="theory-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">CSS3 Theory & Concepts</h2>
+                <p class="section-subtitle">Understanding modern CSS styling and layout techniques</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- What is CSS -->
+                <div class="col-lg-6">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3>What is CSS?</h3>
+                        <p>
+                            CSS (Cascading Style Sheets) is a styling language used to control the presentation 
+                            and layout of HTML documents. It separates content from presentation and enables 
+                            responsive, interactive web designs.
+                        </p>
+                        <div class="key-points">
+                            <div class="point">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Controls visual presentation</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Separates content from styling</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Enables responsive design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS Selectors -->
+                <div class="col-lg-6">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>CSS Selectors</h3>
+                        <p>
+                            Selectors are patterns used to select and style HTML elements. They range from 
+                            simple element selectors to complex pseudo-classes and pseudo-elements.
+                        </p>
+                        <div class="selector-examples">
+                            <code>.class-name</code>
+                            <code>#id-name</code>
+                            <code>element</code>
+                            <code>element:hover</code>
+                            <code>parent > child</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Box Model -->
+                <div class="col-lg-6">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fas fa-square"></i>
+                        </div>
+                        <h3>CSS Box Model</h3>
+                        <p>
+                            Every HTML element is treated as a box with content, padding, border, and margin. 
+                            Understanding the box model is crucial for layout and spacing.
+                        </p>
+                        <div class="box-model-demo">
+                            <div class="box-model-visual">
+                                <div class="margin">
+                                    <div class="border">
+                                        <div class="padding">
+                                            <div class="content">Content</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-labels">
+                                <span class="label margin-label">Margin</span>
+                                <span class="label border-label">Border</span>
+                                <span class="label padding-label">Padding</span>
+                                <span class="label content-label">Content</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flexbox & Grid -->
+                <div class="col-lg-6">
+                    <div class="theory-card">
+                        <div class="card-icon">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <h3>Flexbox & Grid</h3>
+                        <p>
+                            Modern CSS layout systems that provide powerful tools for creating responsive 
+                            and flexible layouts without relying on floats or positioning.
+                        </p>
+                        <div class="layout-examples">
+                            <div class="layout-type">
+                                <h6><i class="fas fa-arrows-alt-h"></i> Flexbox</h6>
+                                <p>One-dimensional layout system</p>
+                            </div>
+                            <div class="layout-type">
+                                <h6><i class="fas fa-border-all"></i> Grid</h6>
+                                <p>Two-dimensional layout system</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INTERACTIVE EXAMPLES ===== -->
+    <section id="examples" class="examples-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Interactive CSS Examples</h2>
+                <p class="section-subtitle">Experience CSS features in action</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Animation Demo -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-magic"></i> CSS Animations Demo</h4>
+                        <div class="animation-demo">
+                            <div class="animated-element pulse-demo">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="animated-element bounce-demo">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="animated-element rotate-demo">
+                                <i class="fas fa-cog"></i>
+                            </div>
+                            <div class="animated-element slide-demo">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                        <div class="animation-controls">
+                            <button class="btn btn-primary btn-sm" onclick="toggleAnimations()">
+                                <i class="fas fa-play"></i> Toggle Animations
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flexbox Demo -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-arrows-alt-h"></i> Flexbox Layout Demo</h4>
+                        <div class="flexbox-demo">
+                            <div class="flex-container">
+                                <div class="flex-item">1</div>
+                                <div class="flex-item">2</div>
+                                <div class="flex-item">3</div>
+                                <div class="flex-item">4</div>
+                            </div>
+                            <div class="flex-controls">
+                                <label>Justify Content:</label>
+                                <select id="justify-content" onchange="updateFlexbox()">
+                                    <option value="flex-start">flex-start</option>
+                                    <option value="center">center</option>
+                                    <option value="flex-end">flex-end</option>
+                                    <option value="space-between">space-between</option>
+                                    <option value="space-around">space-around</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grid Demo -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-border-all"></i> CSS Grid Demo</h4>
+                        <div class="grid-demo">
+                            <div class="grid-container">
+                                <div class="grid-item">1</div>
+                                <div class="grid-item">2</div>
+                                <div class="grid-item">3</div>
+                                <div class="grid-item">4</div>
+                                <div class="grid-item">5</div>
+                                <div class="grid-item">6</div>
+                            </div>
+                            <div class="grid-controls">
+                                <label>Grid Template:</label>
+                                <select id="grid-template" onchange="updateGrid()">
+                                    <option value="2">2 Columns</option>
+                                    <option value="3">3 Columns</option>
+                                    <option value="4">4 Columns</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transform Demo -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-expand-arrows-alt"></i> CSS Transforms Demo</h4>
+                        <div class="transform-demo">
+                            <div class="transform-element" id="transform-element">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="transform-controls">
+                                <button class="btn btn-primary btn-sm" onclick="applyTransform('rotate')">
+                                    <i class="fas fa-redo"></i> Rotate
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyTransform('scale')">
+                                    <i class="fas fa-expand"></i> Scale
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyTransform('skew')">
+                                    <i class="fas fa-arrows-alt-h"></i> Skew
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="resetTransform()">
+                                    <i class="fas fa-undo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Design Demo -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-mobile-alt"></i> Responsive Design Demo</h4>
+                        <div class="responsive-demo">
+                            <div class="responsive-container">
+                                <div class="responsive-item">Desktop</div>
+                                <div class="responsive-item">Tablet</div>
+                                <div class="responsive-item">Mobile</div>
+                            </div>
+                            <div class="responsive-info">
+                                <p>Resize your browser window to see responsive behavior</p>
+                                <div class="current-size">
+                                    <span id="current-width">1200px</span> × <span id="current-height">800px</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color & Gradient Demo -->
+                <div class="col-lg-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-palette"></i> Colors & Gradients Demo</h4>
+                        <div class="color-demo">
+                            <div class="gradient-showcase">
+                                <div class="gradient-item linear-gradient"></div>
+                                <div class="gradient-item radial-gradient"></div>
+                                <div class="gradient-item conic-gradient"></div>
+                            </div>
+                            <div class="color-palette">
+                                <div class="color-swatch" style="background: #6B46C1;"></div>
+                                <div class="color-swatch" style="background: #3B82F6;"></div>
+                                <div class="color-swatch" style="background: #F59E0B;"></div>
+                                <div class="color-swatch" style="background: #10B981;"></div>
+                                <div class="color-swatch" style="background: #EC4899;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CSS FEATURES SECTION ===== -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Modern CSS Features</h2>
+                <p class="section-subtitle">Advanced CSS techniques and capabilities</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h5>Responsive Design</h5>
+                        <p>Media queries, flexible units, and mobile-first approach</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h5>Animations</h5>
+                        <p>Keyframes, transitions, and transform animations</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <h5>Layout Systems</h5>
+                        <p>Flexbox and Grid for modern layouts</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h5>Advanced Styling</h5>
+                        <p>Custom properties, filters, and blend modes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROFESSIONAL FOOTER ===== -->
+    <footer class="footer-main">
+        <div class="footer-content">
+            <div class="container">
+                <div class="row">
+                    <!-- Portfolio Info -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-user-graduate"></i> About This Portfolio
+                            </h5>
+                            <p class="footer-text">
+                                This portfolio demonstrates comprehensive understanding of Full Stack Development technologies 
+                                for academic assessment. Each section includes theory, interactive examples, and working demonstrations.
+                            </p>
+                            <div class="footer-badges">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                                <span class="badge bg-purple">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-link"></i> Quick Links
+                            </h5>
+                            <ul class="footer-links">
+                                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                                <li><a href="Fullstack.html"><i class="fas fa-layer-group"></i> Full Stack</a></li>
+                                <li><a href="html.html"><i class="fab fa-html5"></i> HTML</a></li>
+                                <li><a href="CSS.html"><i class="fab fa-css3-alt"></i> CSS</a></li>
+                                <li><a href="Js.html"><i class="fab fa-js-square"></i> JavaScript</a></li>
+                                <li><a href="bootstrap.html"><i class="fab fa-bootstrap"></i> Bootstrap</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Technology Stack -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-code"></i> Technology Stack
+                            </h5>
+                            <div class="tech-stack-footer">
+                                <div class="tech-item">
+                                    <i class="fab fa-html5"></i>
+                                    <span>HTML5</span>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-css3-alt"></i>
+                                    <span>CSS3</span>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-js-square"></i>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-bootstrap"></i>
+                                    <span>Bootstrap</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-section">
+                            <h5 class="footer-title">
+                                <i class="fas fa-envelope"></i> Contact
+                            </h5>
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-user"></i>
+                                    <span>Pratima Giri</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Full Stack Development</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Academic Year 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">
+                            <i class="fas fa-copyright"></i> 2025 Pratima Giri. All rights reserved.
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link" title="Portfolio">
+                                <i class="fas fa-globe"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="top-move" id="move-top">
+        <a href="#"><i class="fas fa-chevron-up"></i></a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/CSS/site.js"></script>
+</body>
+</html>
